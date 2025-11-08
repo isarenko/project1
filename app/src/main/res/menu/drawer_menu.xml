@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/orders" android:title="История заказов"/>
+        <item android:id="@+id/options" android:title="Возможности"/>
+        <item android:id="@+id/income" android:title="Доходы"/>
+        <item android:id="@+id/wallet" android:title="Кошелек"/>
+        <item android:id="@+id/settings" android:title="Настройки"/>
+        <item android:id="@+id/support" android:title="Служба поддержки"/>
+    </group>
+</menu>
